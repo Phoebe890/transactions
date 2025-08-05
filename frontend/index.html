@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Transaction Monitor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/frontend/assets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <h1>TransactionMonitor</h1>
+                
+                <span>Secure Transaction Management</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li class="active"><a href="index.html">Dashboard</a></li>
+                    <li><a href="transaction.html">New Transaction</a></li>
+                    <li><a href="alerts.html">Alerts</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Investigator</span>
+                <div class="avatar">I</div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Transactions</h3>
+                    <div class="stat-value" id="total-transactions">0</div>
+                    <div class="stat-trend">↑ 12% from last month</div>
+                </div>
+                <div class="stat-card warning">
+                    <h3>Flagged Transactions</h3>
+                    <div class="stat-value" id="flagged-transactions">0</div>
+                    <div class="stat-trend">↑ 8% from last month</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Open Alerts</h3>
+                    <div class="stat-value" id="open-alerts">0</div>
+                    <div class="stat-trend">↓ 3% from last week</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Avg. Resolution Time</h3>
+                    <div class="stat-value" id="avg-resolution">0h</div>
+                    <div class="stat-trend">↓ 15% from last quarter</div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Transactions by Amount</h3>
+                    <canvas id="amountChart" height="200"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Alerts by Status</h3>
+                    <canvas id="alertsChart" height="200"></canvas>
+                </div>
+            </div>
+
+            <div class="recent-transactions">
+                <h2>Recent Transactions</h2>
+                <table id="transactions-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Recipient</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Filled by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="assets/js/dashboard.js"></script>
+</body>
+</html>
